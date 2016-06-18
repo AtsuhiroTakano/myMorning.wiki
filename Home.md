@@ -1,2 +1,2 @@
-Welcome to the *myMorning* wiki!
-=
+myMorning
+今日を、クリエイティブにするために。
