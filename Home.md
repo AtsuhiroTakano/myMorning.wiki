@@ -1,2 +1,2 @@
-Welcome to the myMorning wiki!
+Welcome to the *myMorning* wiki!
 =
